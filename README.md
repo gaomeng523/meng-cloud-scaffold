@@ -25,7 +25,13 @@
 .
 ├── notes/                                         # 学习笔记与排坑总结
 │   ├── 00-本地环境搭建与排坑记录.md
-│   └── 01-第一阶段-脚手架骨架与自动装配笔记.md
+│   ├── 01-第一阶段-脚手架骨架与自动装配笔记.md
+│   ├── 02-第二阶段-公共底座源码精读任务书.md
+│   ├── 03-第三阶段-登录鉴权与跨服务链路任务书.md
+│   └── 04-第四阶段-业务设计模式与新增微服务实战任务书.md
+├── meng-admin-ui/                                 # Vue3 + TS + Element Plus 管理控制台
+│   ├── vite.config.ts                             # /api 代理转发至网关 18080
+│   └── src/views/                                 # 登录、系统管理、字典/参数、区划、组件实验室
 └── meng-framework-java-master/                    # 微服务脚手架源码（已重构为 com.meng）
     ├── meng-common/                               # 公共底座（Starter 自动装配）
     │   ├── meng-common-domain                     # R、ResultCode、ServiceException、常量
